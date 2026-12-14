@@ -1,7 +1,6 @@
 # Talha Saleem — Personal Portfolio
 
-<<<<<<< HEAD
-A responsive personal portfolio built with **HTML5, CSS3 and vanilla JavaScript**, using the Obsidian + Gold visual theme.
+Hello
 
 ## Portfolio sections
 
@@ -67,7 +66,6 @@ After creating each repository on GitHub, send me the three repository URLs and 
 ## Run locally
 
 1. Extract the ZIP.
-<<<<<<< HEAD
 2. Open the `obsidian_gold_portfolio` folder in VS Code.
 3. Open `index.html` in a browser, or use the Live Server extension.
 4. Test the navigation, project detail pages, images and external links.
