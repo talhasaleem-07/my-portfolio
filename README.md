@@ -61,3 +61,14 @@ Then copy the updated files into the cloned folder and run the four Git commands
 ## Technologies
 
 HTML5 · CSS3 · Vanilla JavaScript · Git · GitHub
+
+
+## Publish with GitHub Pages
+
+1. Push the contents of this folder to the `main` branch of your `my-portfolio` repository.
+2. In GitHub, open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select **main** and **/(root)**, then save.
+5. Open `https://talhasaleem-07.github.io/my-portfolio/` after the Pages deployment finishes.
+
+When updating an existing local Git repository, copy these updated files into that repository folder, then run `git status`, `git add .`, `git commit -m "Fix responsive portfolio layout"`, and `git push origin main`.
