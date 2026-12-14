@@ -157,7 +157,6 @@ img { display: block; max-width: 100%; }
   .project-detail-hero { padding-top: 45px; }
 }
 @media (max-width: 480px) { .detail-gallery { grid-template-columns: 1fr; } }
-<<<<<<< HEAD
 
 
 /* Home code-editor visual and About profile portrait */
@@ -202,5 +201,3 @@ img { display: block; max-width: 100%; }
   .about-photo-wrap { width: min(290px, 82%); margin-bottom: 8px; }
   .project-body .repo-link { margin-left: 0; }
 }
-=======
->>>>>>> bb61ada9649c8fcdce11bbdff36e01d73e8498ee
